@@ -1,0 +1,4 @@
+🤖 CometX > goto twitter.com
+🤖 CometX > search "أفضل ذكاء اصطناعي"
+🤖 CometX > click 500 300
+🤖 CometX > screenshot
